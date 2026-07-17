@@ -1,3 +1,3 @@
 '''Lab itf'''
 print("HEllo")
-print("NA JA")
+print("NA")
